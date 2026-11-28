@@ -1,3 +1,9 @@
+phi-adapter-deco (0.2.0-2) trixie; urgency=medium
+
+  * Rebuilt against phi-adapter-sdk 0.42.0
+
+ -- Marius Schumacher <marius.schumacher@phisys.com>  Sat, 28 Nov 2026 20:01:41 +0100
+
 phi-adapter-deco (0.2.0-1) trixie; urgency=medium
 
   * The factory searches by itself: it answers core's factory.discover (SDK
